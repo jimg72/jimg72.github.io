@@ -132,7 +132,7 @@ Paul won with the **10th-highest** score. Jerry lost with the **third-highest**.
 | **Hilton** | 6–6 | Beat Phil and Thomas to get to **8–6**, where his **1,439.6 points** give him a head start on most wild-card rivals. A split leaves him needing help. Two losses end the run. |
 | **Jim** | 6–6 | Beat Rickey and Jerry. If Phil also beats Hilton and Rickey beats Shawn, **8–6 gets the Wieners in**. At **7–7**, we need help and points. At **6–8**, we can start arguing about keepers. |
 | **Thomas** | 5–7 | Must beat Scott and Hilton. One wild-card route at **7–7** has Rickey winning both and Jerry losing to both Shawn and Jim. That leaves a spot Thomas can win on points. |
-| **Ashley** | 5–7 | Must beat Paul and Danny. If Richard loses both, she can take White by making up **156.2 points** and passing him. There’s also a **7–7** wild-card path with help and points. |
+| **Ashley** | 5–7 | Must beat Paul and Danny. If Richard loses both, he can take White by making up **156.2 points** and passing him. There’s also a **7–7** wild-card path with help and points. |
 | **Paul** | 4–8 | **Eliminated.** His ceiling is **6–8**. He can still spoil Ashley’s run or make Richard sweat. |
 | **Danny** | 1–11 | **Eliminated.** He still gets Richard and Ashley, so the White Division may have to go through a man with one win. |
 
